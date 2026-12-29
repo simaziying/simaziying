@@ -81,15 +81,6 @@ reproduction, and evidence you can check yourself.
 | **Fix validation** | Re-test of the patched build against the original attack path, confirmed before any advisory is drafted |
 | **Disclosure support** | Advisory draft for your review, CVSS scoring input, credit handling as you prefer, and confidentiality until the coordinated release date |
 
-## Pricing
-
-Pricing is based on effective business logic lines of code, excluding
-blank lines, comments, generated code and third-party dependencies. Rates
-are tiered: each tier applies only to the lines that fall within it, and
-the minimum engagement is USD 500.
-
-![Source Code Security Audit: Volume Pricing](Pricing_Tiers_EN.png)
-
 ## Working With
 
 I work with software vendors, product security teams (PSIRT), security
